@@ -88,7 +88,7 @@ export default function Contact({ onVisible }: ContactProps) {
             <div className="space-y-4 laptop:space-y-0.5 text-gray-700 laptop:text-xs desktop:text-[14px]">
               <p className="italic">By Appointment Only</p>
               <p className="leading-relaxed">
-                2915 Red Hill Ave., A102<br />
+                2915 Red Hill Ave., F203<br />
                 Costa Mesa, CA  92626
               </p>
             </div>
